@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUIMER DOG ($SDOG) — The Ultimate Meme Coin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        dark: '#050508',
+                        charcoal: '#0b0c10',
+                        cardBg: 'rgba(18, 20, 29, 0.7)',
+                        electricBlue: '#00f2fe',
+                        neonCyan: '#4facfe',
+                    },
+                    boxShadow: {
+                        'neon': '0 0 25px rgba(0, 242, 254, 0.4)',
+                        'neon-lg': '0 0 50px rgba(0, 242, 254, 0.6)',
+                        'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #050508;
+            color: #f3f4f6;
+            overflow-x: hidden;
+        }
+
+        /* Glassmorphism */
+        .glass-card {
+            background: rgba(15, 17, 26, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(0, 242, 254, 0.15);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(0, 242, 254, 0.4);
+            box-shadow: 0 0 30px rgba(0, 242, 254, 0.2);
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(2deg); }
+        }
+
+        .animate-float {
+            animation: float 5s ease-in-out infinite;
+        }
+
+        /* Glowing text & gradients */
+        .text-glow {
+            text-shadow: 0 0 20px rgba(0, 242, 254, 0.5);
+        }
+
+        .bg-gradient-radial {
+            background: radial-gradient(circle at center, rgba(0, 242, 254, 0.15) 0%, transparent 70%);
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050508;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1f293d;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00f2fe;
+        }
+    </style>
+</head>
+<body class="bg-dark text-gray-100 selection:bg-electricBlue selection:text-black">
+
+    <div class="fixed top-0 left-1/4 w-96 h-96 bg-electricBlue/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+    <div class="fixed bottom-1/4 right-1/4 w-96 h-96 bg-neonCyan/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-card border-b border-white/5 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SUIMER DOG Logo" class="w-10 h-10 rounded-full border border-electricBlue/40 shadow-neon group-hover:scale-110 transition-transform">
+                <span class="font-black text-xl tracking-wider bg-gradient-to-r from-electricBlue to-neonCyan bg-clip-text text-transparent">SDOG</span>
+            </a>
+
+            <div class="hidden md:flex items-center space-x-8 font-medium text-sm">
+                <a href="#about" class="text-gray-300 hover:text-electricBlue transition-colors">About</a>
+                <a href="#memes" class="text-gray-300 hover:text-electricBlue transition-colors">Memes</a>
+                <a href="#token" class="text-gray-300 hover:text-electricBlue transition-colors">Token</a>
+                <a href="#roadmap" class="text-gray-300 hover:text-electricBlue transition-colors">Roadmap</a>
+                <a href="#community" class="text-gray-300 hover:text-electricBlue transition-colors">Community</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="#token" class="relative inline-flex items-center justify-center p-0.5 overflow-hidden text-sm font-bold rounded-full group bg-gradient-to-br from-electricBlue to-neonCyan text-black group-hover:from-electricBlue group-hover:to-neonCyan hover:shadow-neon transition-all">
+                    <span class="relative px-6 py-2.5 transition-all ease-in duration-75 bg-electricBlue rounded-full group-hover:bg-opacity-0 font-extrabold">
+                        BUY $SDOG
+                    </span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-28 pb-16 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-radial pointer-events-none"></div>
+        <div class="max-w-5xl mx-auto px-4 text-center relative z-10 flex flex-col items-center">
+            
+            <div class="relative mb-8">
+                <div class="absolute -inset-4 bg-gradient-to-r from-electricBlue to-neonCyan rounded-full blur-xl opacity-40 animate-pulse"></div>
+                <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SUIMER DOG" class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full border-2 border-electricBlue shadow-neon-lg animate-float object-cover">
+            </div>
+
+            <div class="inline-flex items-center px-4 py-1.5 rounded-full glass-card border border-electricBlue/30 text-electricBlue font-bold text-sm mb-6 tracking-widest shadow-neon">
+                $SDOG TICKER
+            </div>
+
+            <h1 class="text-5xl sm:text-7xl lg:text-8xl font-black tracking-tight mb-4 uppercase text-white text-glow">
+                SUIMER DOG
+            </h1>
+
+            <p class="text-xl sm:text-2xl font-semibold text-neonCyan mb-6 tracking-wide">
+                The dog. The meme. The movement.
+            </p>
+
+            <p class="max-w-xl text-gray-400 text-base sm:text-lg mb-10 leading-relaxed">
+                $SDOG is a simple meme coin powered by community, internet culture, and pure dog energy.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+                <a href="#token" class="w-full sm:w-auto px-8 py-4 rounded-full bg-gradient-to-r from-electricBlue to-neonCyan text-black font-extrabold text-lg shadow-neon hover:shadow-neon-lg hover:scale-105 transition-all text-center">
+                    BUY $SDOG
+                </a>
+                <a href="#community" class="w-full sm:w-auto px-8 py-4 rounded-full glass-card text-white font-bold text-lg hover:bg-white/10 transition-all border border-white/10 text-center">
+                    JOIN THE COMMUNITY
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-white/5 my-12">
+
+    <section id="about" class="py-24 relative">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="glass-card rounded-3xl p-8 sm:p-12 relative overflow-hidden border border-electricBlue/20">
+                <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-electricBlue/10 rounded-full blur-3xl pointer-events-none"></div>
+                
+                <h2 class="text-3xl sm:text-4xl font-black mb-6 tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">
+                    WHAT IS SDOG?
+                </h2>
+                
+                <p class="text-gray-300 text-lg sm:text-xl leading-relaxed font-light">
+                    SUIMER DOG is a meme coin built for the people who believe every great movement starts with a great meme. No complicated story. No boring corporate energy. Just a dog, a community, and an unstoppable internet presence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="memes" class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-black mb-4 tracking-wider text-glow">
+                    DOGS TO THE MOON
+                </h2>
+                <p class="text-gray-400 max-w-md mx-auto">Pure internet culture distilled into unmatched dog energy.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-20 h-20 rounded-full overflow-hidden mb-6 border-2 border-electricBlue/40 group-hover:shadow-neon transition-all">
+                        <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SDOG" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Much Meme</h3>
+                    <p class="text-gray-400 text-sm">Vibes are immaculate. The network is buzzing.</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-20 h-20 rounded-full overflow-hidden mb-6 border-2 border-neonCyan/40 group-hover:shadow-neon transition-all">
+                        <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SDOG" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Very SDOG</h3>
+                    <p class="text-gray-400 text-sm">Iconic look, legendary status, absolute alpha energy.</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-20 h-20 rounded-full overflow-hidden mb-6 border-2 border-electricBlue/40 group-hover:shadow-neon transition-all">
+                        <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SDOG" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Such Community</h3>
+                    <p class="text-gray-400 text-sm">United by laughter, memes, and unstoppable momentum.</p>
+                </div>
+
+                <div class="glass-card rounded-2xl p-6 flex flex-col items-center text-center transition-all duration-300 hover:-translate-y-2 group">
+                    <div class="w-20 h-20 rounded-full overflow-hidden mb-6 border-2 border-neonCyan/40 group-hover:shadow-neon transition-all">
+                        <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SDOG" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 text-white">Maximum Dog Energy</h3>
+                    <p class="text-gray-400 text-sm">No brakes on this train. Straight to the stratosphere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="token" class="py-24 relative">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black mb-2 text-glow">TOKENOMICS</h2>
+                <p class="text-gray-400">The core details of $SDOG</p>
+            </div>
+
+            <div class="glass-card rounded-3xl p-8 sm:p-10 border border-electricBlue/30 shadow-neon">
+                <div class="flex items-center justify-between pb-6 border-b border-white/10 mb-6">
+                    <div class="flex items-center gap-4">
+                        <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SDOG Logo" class="w-14 h-14 rounded-full border border-electricBlue">
+                        <div>
+                            <h3 class="text-2xl font-black text-white">TOKEN</h3>
+                            <span class="text-electricBlue font-bold text-sm tracking-wider">SECURE & DECENTRALIZED</span>
+                        </div>
+                    </div>
+                    <span class="px-4 py-1.5 rounded-full bg-electricBlue/10 border border-electricBlue/30 text-electricBlue font-bold text-sm">
+                        $SDOG
+                    </span>
+                </div>
+
+                <div class="space-y-4 mb-8">
+                    <div class="flex justify-between items-center py-3 border-b border-white/5">
+                        <span class="text-gray-400 font-medium">Name</span>
+                        <span class="font-bold text-white">SUIMER DOG</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3 border-b border-white/5">
+                        <span class="text-gray-400 font-medium">Symbol</span>
+                        <span class="font-bold text-electricBlue">$SDOG</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3 border-b border-white/5">
+                        <span class="text-gray-400 font-medium">Type</span>
+                        <span class="font-bold text-white">Meme Coin</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3 border-b border-white/5">
+                        <span class="text-gray-400 font-medium">Contract Address</span>
+                        <span class="font-mono text-xs sm:text-sm text-neonCyan bg-black/40 px-3 py-1 rounded border border-white/10">[Coming Soon / Placeholder]</span>
+                    </div>
+                    <div class="flex justify-between items-center py-3">
+                        <span class="text-gray-400 font-medium">Blockchain / Chain</span>
+                        <span class="font-bold text-white">[Placeholder]</span>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <a href="#" class="inline-block w-full sm:w-auto px-10 py-4 rounded-full bg-gradient-to-r from-electricBlue to-neonCyan text-black font-extrabold text-base shadow-neon hover:shadow-neon-lg transition-all">
+                        BUY $SDOG NOW
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="roadmap" class="py-24 relative">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-black mb-4 tracking-wider text-glow">ROADMAP</h2>
+                <p class="text-gray-400">The journey of SUIMER DOG</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between border-t-4 border-electricBlue">
+                    <div>
+                        <span class="text-electricBlue font-black text-2xl mb-4 block">01</span>
+                        <h3 class="text-xl font-bold mb-3 text-white">THE AWAKENING</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Launch the website, establish the community, and unleash SDOG.</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5">
+                        <span class="text-xs text-electricBlue font-semibold uppercase tracking-wider">Phase One</span>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between border-t-4 border-neonCyan">
+                    <div>
+                        <span class="text-neonCyan font-black text-2xl mb-4 block">02</span>
+                        <h3 class="text-xl font-bold mb-3 text-white">THE PACK</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Grow the community, create memes, and spread SDOG across the internet.</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5">
+                        <span class="text-xs text-neonCyan font-semibold uppercase tracking-wider">Phase Two</span>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl p-8 flex flex-col justify-between border-t-4 border-electricBlue">
+                    <div>
+                        <span class="text-electricBlue font-black text-2xl mb-4 block">03</span>
+                        <h3 class="text-xl font-bold mb-3 text-white">THE MOON</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Become an unforgettable meme coin and take the dog energy everywhere.</p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-white/5">
+                        <span class="text-xs text-electricBlue font-semibold uppercase tracking-wider">Phase Three</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="community" class="py-24 relative">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <div class="glass-card rounded-3xl p-10 sm:p-16 border border-electricBlue/20 shadow-neon">
+                <h2 class="text-4xl sm:text-5xl font-black mb-4 tracking-wider text-glow">JOIN THE PACK</h2>
+                <p class="text-gray-300 text-lg mb-10">Every dog needs a pack. Come bark with us.</p>
+
+                <div class="flex flex-wrap justify-center gap-4 sm:gap-6">
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-6 py-3.5 rounded-full bg-black/60 border border-white/20 hover:border-electricBlue hover:text-electricBlue transition-all text-white font-bold group">
+                        <i class="fa-brands fa-x-twitter text-xl group-hover:scale-110 transition-transform"></i>
+                        <span>X / Twitter</span>
+                    </a>
+                    <a href="https://telegram.org" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-6 py-3.5 rounded-full bg-black/60 border border-white/20 hover:border-neonCyan hover:text-neonCyan transition-all text-white font-bold group">
+                        <i class="fa-brands fa-telegram text-xl group-hover:scale-110 transition-transform"></i>
+                        <span>Telegram</span>
+                    </a>
+                    <a href="https://discord.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 px-6 py-3.5 rounded-full bg-black/60 border border-white/20 hover:border-electricBlue hover:text-electricBlue transition-all text-white font-bold group">
+                        <i class="fa-brands fa-discord text-xl group-hover:scale-110 transition-transform"></i>
+                        <span>Discord</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/10 py-12 bg-black/40">
+        <div class="max-w-7xl mx-auto px-4 text-center flex flex-col items-center">
+            <img src="https://i.imgur.com/Jl8MGID.jpeg" alt="SUIMER DOG Logo" class="w-12 h-12 rounded-full border border-electricBlue/40 mb-4 shadow-neon">
+            
+            <p class="font-bold text-white tracking-widest text-sm mb-2">SUIMER DOG © 2026</p>
+            
+            <p class="text-gray-500 text-xs max-w-lg leading-relaxed">
+                $SDOG is a meme coin created for entertainment and community culture. Nothing on this website constitutes financial advice.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
